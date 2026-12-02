@@ -478,7 +478,7 @@ body.classmode .build-star.big{width:36px;height:36px}
 
 <!-- ============================================================ 1 DC motor -->
 <section class="sheet" id="sheet-motor" role="tabpanel" aria-labelledby="tab-motor">
-  <div class="shead"><h2 data-i="m.h2">The motor stops accelerating when its back emf catches up with the supply</h2><span class="src" data-i="m.src">Example 1, slides 8 to 14; Your turn, slide 64</span></div>
+  <div class="shead"><h2 data-i="m.h2">The motor stops accelerating when its back emf catches up with the supply</h2><span class="src" data-i="m.src">Example 1, slides 8 to 14; Your turn, slide 62</span></div>
   <details class="howto" id="howto-motor" open>
     <summary><span data-i="hw.sheet">How to use this sheet</span><span class="h" data-i="hw.fold">click to fold</span></summary>
     <div data-i="hw.motor">
@@ -487,7 +487,7 @@ body.classmode .build-star.big{width:36px;height:36px}
       <li>The three plots show the speed <var>ω</var>, the supply and back emf voltages, and the armature current. The bars next to the rotor show the same three values at the instant of the time bar.</li>
       <li><b>Results</b> gives the time constant <var>τ</var>, the final speed and the time 4<var>τ</var>. The dot on the speed curve marks <var>t</var> = <var>τ</var>, where the motor has 63 % of its final speed.</li>
       <li>Tick <b>Keep the inductance L</b> to solve the second-order model. The grey dashed curves then show the lecture model with <var>L</var> neglected, so you can see how much <var>L</var> changes.</li>
-      <li><b>Your turn, slide 64:</b> work the task on paper, type the four answers and press <b>Check answers</b>. Wrong boxes turn red and a hint appears. <b>Set the task values</b> puts the task into the sliders so that you can read your answers off the plots.</li>
+      <li><b>Your turn, slide 62:</b> work the task on paper, type the four answers and press <b>Check answers</b>. Wrong boxes turn red and a hint appears. <b>Set the task values</b> puts the task into the sliders so that you can read your answers off the plots.</li>
     </ol>
     <p class="try"><b>Try this</b>Raise <var>k</var>. Both <var>τ</var> = <var>JR</var>/<var>k</var><sup>2</sup> and the final speed <var>e</var>/<var>k</var> fall: a stronger motor reaches a lower speed, faster.</p>
     </div>
@@ -507,7 +507,7 @@ body.classmode .build-star.big{width:36px;height:36px}
         <label class="cb" style="margin-top:10px"><input type="checkbox" id="m-useL"><span data-i="m.useL">Keep the inductance <var>L</var></span></label></div>
       <div><h3 data-i="results">Results</h3><dl class="ro" id="m-ro"></dl></div>
       <div class="chk" id="m-chk">
-        <h3 data-i="m.yt">Your turn, slide 64</h3>
+        <h3 data-i="m.yt">Your turn, slide 62</h3>
         <p class="fb" data-i="m.ytdata">J = 0.01 kg·m², R = 1 Ω, k₁ = k₂ = 0.05, L neglected, 12 V applied.</p>
         <div class="row"><label for="yt-g" data-i="m.ytg">Gain of ω(s)/E(s)</label><input class="num" id="yt-g" inputmode="decimal" autocomplete="off"></div>
         <div class="row"><label for="yt-t" data-i="m.ytt">Time constant τ (s)</label><input class="num" id="yt-t" inputmode="decimal" autocomplete="off"></div>
@@ -538,7 +538,7 @@ body.classmode .build-star.big{width:36px;height:36px}
 
 <!-- ============================================================ 2 Suspension -->
 <section class="sheet" id="sheet-susp" role="tabpanel" aria-labelledby="tab-susp" hidden>
-  <div class="shead"><h2 data-i="s.h2">The suspension trades ride comfort against grip</h2><span class="src" data-i="s.src">Example 2, Figs. 5.4 and 5.5, slides 15 to 21</span></div>
+  <div class="shead"><h2 data-i="s.h2">The suspension trades ride comfort against grip</h2><span class="src" data-i="s.src">Example 2, Figs. 5.4 and 5.5, slides 15 to 19</span></div>
   <details class="howto" id="howto-susp" open>
     <summary><span data-i="hw.sheet">How to use this sheet</span><span class="h" data-i="hw.fold">click to fold</span></summary>
     <div data-i="hw.susp">
@@ -581,10 +581,10 @@ body.classmode .build-star.big{width:36px;height:36px}
     </div>
     <details class="model"><summary data-i="model">Model and equations</summary>
       <div data-i="s.model">
-      <p>Two masses, all displacements up (slide 21):</p>
+      <p>Two masses, all displacements up (slide 19):</p>
       <div class="eq"><var>m ẍ</var><sub>a</sub> = −<var>k</var>(<var>x</var><sub>a</sub> − <var>x</var><sub>t</sub>) − <var>b</var>(<var>ẋ</var><sub>a</sub> − <var>ẋ</var><sub>t</sub>)</div>
       <div class="eq"><var>m</var><sub>t</sub><var>ẍ</var><sub>t</sub> = <var>k</var>(<var>x</var><sub>a</sub> − <var>x</var><sub>t</sub>) + <var>b</var>(<var>ẋ</var><sub>a</sub> − <var>ẋ</var><sub>t</sub>) − <var>k</var><sub>l</sub>(<var>x</var><sub>t</sub> − <var>x</var>)</div>
-      <p>One mass (Fig. 5.4, slide 18): one spring stands for the suspension spring and the tyre in series, <var>k</var><sub>eq</sub> = <var>k k</var><sub>l</sub>/(<var>k</var> + <var>k</var><sub>l</sub>), so <var>X</var><sub>a</sub>/<var>X</var> = (<var>bs</var> + <var>k</var><sub>eq</sub>)/(<var>ms</var><sup>2</sup> + <var>bs</var> + <var>k</var><sub>eq</sub>). Two masses (the equations of slide 21 solved together): <var>X</var><sub>a</sub>/<var>X</var> = <var>k</var><sub>l</sub>(<var>bs</var> + <var>k</var>)/Δ(<var>s</var>).</p>
+      <p>One mass (Fig. 5.4, slide 17): one spring stands for the suspension spring and the tyre in series, <var>k</var><sub>eq</sub> = <var>k k</var><sub>l</sub>/(<var>k</var> + <var>k</var><sub>l</sub>), so <var>X</var><sub>a</sub>/<var>X</var> = (<var>bs</var> + <var>k</var><sub>eq</sub>)/(<var>ms</var><sup>2</sup> + <var>bs</var> + <var>k</var><sub>eq</sub>). Two masses (the equations of slide 19 solved together): <var>X</var><sub>a</sub>/<var>X</var> = <var>k</var><sub>l</sub>(<var>bs</var> + <var>k</var>)/Δ(<var>s</var>).</p>
       <p>The tyre is a linear spring in the model, so it can pull the wheel down. When the stretch <var>x</var><sub>t</sub> − <var>x</var> exceeds the static tyre compression (<var>m</var> + <var>m</var><sub>t</sub>)<var>g</var>/<var>k</var><sub>l</sub>, a real wheel would leave the road; the sheet marks this instead of modelling it. The road arrives at the speed <var>V</var>; the drawing shows vertical motion 6 times larger than horizontal distance.</p>
       </div>
     </details>
@@ -593,7 +593,7 @@ body.classmode .build-star.big{width:36px;height:36px}
 
 <!-- ============================================================ 3 Four types -->
 <section class="sheet" id="sheet-types" role="tabpanel" aria-labelledby="tab-types" hidden>
-  <div class="shead"><h2 data-i="t.h2">Four transfer-function types cover every element of this lecture</h2><span class="src" data-i="t.src">Section 5.4, slides 27 to 46</span></div>
+  <div class="shead"><h2 data-i="t.h2">Four transfer-function types cover every element of this lecture</h2><span class="src" data-i="t.src">Section 5.4, slides 25 to 44</span></div>
   <details class="howto" id="howto-types" open>
     <summary><span data-i="hw.sheet">How to use this sheet</span><span class="h" data-i="hw.fold">click to fold</span></summary>
     <div data-i="hw.types">
@@ -633,7 +633,7 @@ body.classmode .build-star.big{width:36px;height:36px}
 
 <!-- ============================================================ 4 wn and zeta -->
 <section class="sheet" id="sheet-params" role="tabpanel" aria-labelledby="tab-params" hidden>
-  <div class="shead"><h2 data-i="p.h2">ω<sub>n</sub> and ζ come straight from the denominator</h2><span class="src" data-i="p.src">Problems 1 to 4, slides 48 to 55</span></div>
+  <div class="shead"><h2 data-i="p.h2">ω<sub>n</sub> and ζ come straight from the denominator</h2><span class="src" data-i="p.src">Problems 1 to 4, slides 46 to 53</span></div>
   <details class="howto" id="howto-params" open>
     <summary><span data-i="hw.sheet">How to use this sheet</span><span class="h" data-i="hw.fold">click to fold</span></summary>
     <div data-i="hw.params">
@@ -682,7 +682,7 @@ body.classmode .build-star.big{width:36px;height:36px}
     </div>
     <details class="model"><summary data-i="model">Model and equations</summary>
       <div data-i="p.model">
-      <p>Write the denominator with a leading 1 and compare it term by term with the standard form (slides 39 and 45):</p>
+      <p>Write the denominator with a leading 1 and compare it term by term with the standard form (slides 37 and 43):</p>
       <div class="eq"><span class="frac"><span>output</span><span>input</span></span> = <span class="frac"><span><var>K</var><sub>s</sub><var>ω</var><sub>n</sub><sup>2</sup></span><span><var>s</var><sup>2</sup> + 2<var>ζω</var><sub>n</sub><var>s</var> + <var>ω</var><sub>n</sub><sup>2</sup></span></span></div>
       <p>The poles are <var>s</var> = −<var>ζω</var><sub>n</sub> ± <var>jω</var><sub>n</sub>√(1 − <var>ζ</var><sup>2</sup>) for <var>ζ</var> &lt; 1. Their distance from the origin is <var>ω</var><sub>n</sub>; the smaller <var>ζ</var>, the closer they sit to the imaginary axis. The notes wrote ξ (xi) for the damping ratio in Problems 1, 2 and 4; this sheet uses ζ, as the deck does. Lecture 6 reads the step response in terms of these two numbers.</p>
       </div>
@@ -692,7 +692,7 @@ body.classmode .build-star.big{width:36px;height:36px}
 
 <!-- ============================================================ 5 Two disks -->
 <section class="sheet" id="sheet-disks" role="tabpanel" aria-labelledby="tab-disks" hidden>
-  <div class="shead"><h2 data-i="d.h2">Two disks on a flexible shaft keep speeding up and keep twisting</h2><span class="src" data-i="d.src">Problem 5, slides 56 to 58</span></div>
+  <div class="shead"><h2 data-i="d.h2">Two disks on a flexible shaft keep speeding up and keep twisting</h2><span class="src" data-i="d.src">Problem 5, slides 54 to 56</span></div>
   <details class="howto" id="howto-disks" open>
     <summary><span data-i="hw.sheet">How to use this sheet</span><span class="h" data-i="hw.fold">click to fold</span></summary>
     <div data-i="hw.disks">
@@ -730,7 +730,7 @@ body.classmode .build-star.big{width:36px;height:36px}
     </div>
     <details class="model"><summary data-i="model">Model and equations</summary>
       <div data-i="d.model">
-      <p>Gear (1), lower disk (2), upper disk (3), slide 57:</p>
+      <p>Gear (1), lower disk (2), upper disk (3), slide 55:</p>
       <div class="eq"><var>T</var><sub>2</sub> = <span class="frac"><span><var>R</var><sub>2</sub></span><span><var>R</var></span></span><var>T</var>,&nbsp;&nbsp; <var>J</var><sub>2</sub><var>θ̈</var><sub>2</sub> = <var>T</var><sub>2</sub> − <var>K</var>(<var>θ</var><sub>2</sub> − <var>θ</var><sub>1</sub>),&nbsp;&nbsp; <var>J</var><sub>1</sub><var>θ̈</var><sub>1</sub> = <var>K</var>(<var>θ</var><sub>2</sub> − <var>θ</var><sub>1</sub>)</div>
       <div class="eq"><span class="frac"><span><var>θ</var><sub>1</sub>(<var>s</var>)</span><span><var>T</var>(<var>s</var>)</span></span> = <span class="frac"><span><var>R</var><sub>2</sub>/<var>R</var></span><span><var>s</var><sup>2</sup>(<var>J</var><sub>1</sub><var>J</var><sub>2</sub><var>s</var><sup>2</sup>/<var>K</var> + <var>J</var><sub>1</sub> + <var>J</var><sub>2</sub>)</span></span></div>
       <p>The factor <var>s</var><sup>2</sup> gives two poles at the origin: a constant torque makes the pair spin faster and faster. The other factor gives the oscillation of the disks against each other. The pinion inertia and bearing friction are neglected, as in the problem.</p>
@@ -1345,14 +1345,14 @@ I18N.tr = {
 
   // ---------- 1 DC motor
   'm.h2': 'Ters emk besleme gerilimine yetiştiğinde motor hızlanmayı bırakır',
-  'm.src': 'Örnek 1, slayt 8 ile 14 arası; Sıra sizde, slayt 64',
+  'm.src': 'Örnek 1, slayt 8 ile 14 arası; Sıra sizde, slayt 62',
   'hw.motor': `
     <ol>
       <li>Besleme gerilimi <var>e</var>, eylemsizlik momenti <var>J</var>, direnç <var>R</var> ve motor sabiti <var>k</var> kaydırıcılarla ayarlanır. Gerilim <var>t</var> = 0 ânında, motor dururken uygulanır.</li>
       <li>Üç grafik hızı <var>ω</var>, besleme ve ters emk gerilimlerini ve endüvi akımını gösterir. Rotorun yanındaki çubuklar aynı üç değeri zaman çubuğunun gösterdiği ânda verir.</li>
       <li><b>Sonuçlar</b> zaman sabiti <var>τ</var>'yu, kalıcı hızı ve 4<var>τ</var> süresini verir. Hız eğrisindeki nokta <var>t</var> = <var>τ</var> ânını gösterir; motor bu ânda kalıcı hızının %63'üne ulaşmıştır.</li>
       <li><b>L endüktansını hesaba kat</b> kutusunu işaretlerseniz ikinci mertebe model çözülür. Gri kesikli eğriler o zaman <var>L</var>'nin ihmal edildiği ders modelini gösterir; <var>L</var>'nin sonucu ne kadar değiştirdiğini görürsünüz.</li>
-      <li><b>Sıra sizde, slayt 64:</b> görevi kâğıt üzerinde çözün, dört yanıtı yazın ve <b>Yanıtları denetle</b>'ye basın. Yanlış kutular kırmızıya döner ve bir ipucu çıkar. <b>Görevin değerlerini yükle</b> görevin verilerini kaydırıcılara koyar; yanıtlarınızı grafiklerden okuyabilirsiniz.</li>
+      <li><b>Sıra sizde, slayt 62:</b> görevi kâğıt üzerinde çözün, dört yanıtı yazın ve <b>Yanıtları denetle</b>'ye basın. Yanlış kutular kırmızıya döner ve bir ipucu çıkar. <b>Görevin değerlerini yükle</b> görevin verilerini kaydırıcılara koyar; yanıtlarınızı grafiklerden okuyabilirsiniz.</li>
     </ol>
     <p class="try"><b>Deneyin</b><var>k</var>'yı artırın. Hem <var>τ</var> = <var>JR</var>/<var>k</var><sup>2</sup> hem de kalıcı hız <var>e</var>/<var>k</var> düşer: daha güçlü bir motor daha düşük bir hıza, daha çabuk ulaşır.</p>`,
   'm.sc': 'Dönen motor rotoru; besleme gerilimi, ters emk ve akım için çubuklar',
@@ -1361,7 +1361,7 @@ I18N.tr = {
   'm.f3': 'Endüvi akımı <span class="u">i, A cinsinden</span><span class="key"><i style="--c:var(--alt)"></i><var>i</var>(<var>t</var>)</span>',
   'm.motor': 'Motor',
   'm.useL': '<var>L</var> endüktansını hesaba kat',
-  'm.yt': 'Sıra sizde, slayt 64',
+  'm.yt': 'Sıra sizde, slayt 62',
   'm.ytdata': 'J = 0,01 kg·m², R = 1 Ω, k₁ = k₂ = 0,05, L ihmal ediliyor, 12 V uygulanıyor.',
   'm.ytg': 'ω(s)/E(s)\'nin kazancı',
   'm.ytt': 'Zaman sabiti τ (s)',
@@ -1379,7 +1379,7 @@ I18N.tr = {
 
   // ---------- 2 Suspension
   's.h2': 'Süspansiyon, sürüş konforunu yol tutuşuyla takas eder',
-  's.src': 'Örnek 2, Şekil 5.4 ve 5.5, slayt 15 ile 21 arası',
+  's.src': 'Örnek 2, Şekil 5.4 ve 5.5, slayt 15 ile 19 arası',
   'hw.susp': `
     <ol>
       <li>Kaydırıcıların üstünden bir yol seçin: 8 cm tümsek, 5 cm bordür ya da dalgalı yol. Sürüş hızı <var>V</var>'yi ayarlayın.</li>
@@ -1403,15 +1403,15 @@ I18N.tr = {
   's.pq': 'Sönümleyiciyi çok sertleştirin (büyük <var>b</var>). Gövde tümsekte daha az mı sarsılır?',
   's.pa': 'Hayır, daha çok sarsılır. Sert bir sönümleyici yolu neredeyse doğrudan gövdeye iletir, bu yüzden en büyük gövde ivmesi <var>b</var> ile artar. Çok yumuşak bir sönümleyici en rahat sürüşü verir ama tekerleği zıplatır ve lastik uzaması yeniden büyür. Tarama bunu gösterir: konfor küçük bir <var>b</var> ister, yol tutuşu ortalarda bir değerde en iyidir. <var>b</var>\'yi seçmek ikisi arasında bir takastır.',
   's.model': `
-      <p>İki kütle, bütün yer değiştirmeler yukarı pozitif (slayt 21):</p>
+      <p>İki kütle, bütün yer değiştirmeler yukarı pozitif (slayt 19):</p>
       <div class="eq"><var>m ẍ</var><sub>a</sub> = −<var>k</var>(<var>x</var><sub>a</sub> − <var>x</var><sub>t</sub>) − <var>b</var>(<var>ẋ</var><sub>a</sub> − <var>ẋ</var><sub>t</sub>)</div>
       <div class="eq"><var>m</var><sub>t</sub><var>ẍ</var><sub>t</sub> = <var>k</var>(<var>x</var><sub>a</sub> − <var>x</var><sub>t</sub>) + <var>b</var>(<var>ẋ</var><sub>a</sub> − <var>ẋ</var><sub>t</sub>) − <var>k</var><sub>l</sub>(<var>x</var><sub>t</sub> − <var>x</var>)</div>
-      <p>Tek kütle (Şekil 5.4, slayt 18): tek bir yay, süspansiyon yayı ile lastiğin seri bağlantısını temsil eder, <var>k</var><sub>eq</sub> = <var>k k</var><sub>l</sub>/(<var>k</var> + <var>k</var><sub>l</sub>); böylece <var>X</var><sub>a</sub>/<var>X</var> = (<var>bs</var> + <var>k</var><sub>eq</sub>)/(<var>ms</var><sup>2</sup> + <var>bs</var> + <var>k</var><sub>eq</sub>). İki kütle (slayt 21 denklemleri birlikte çözülünce): <var>X</var><sub>a</sub>/<var>X</var> = <var>k</var><sub>l</sub>(<var>bs</var> + <var>k</var>)/Δ(<var>s</var>).</p>
+      <p>Tek kütle (Şekil 5.4, slayt 17): tek bir yay, süspansiyon yayı ile lastiğin seri bağlantısını temsil eder, <var>k</var><sub>eq</sub> = <var>k k</var><sub>l</sub>/(<var>k</var> + <var>k</var><sub>l</sub>); böylece <var>X</var><sub>a</sub>/<var>X</var> = (<var>bs</var> + <var>k</var><sub>eq</sub>)/(<var>ms</var><sup>2</sup> + <var>bs</var> + <var>k</var><sub>eq</sub>). İki kütle (slayt 19 denklemleri birlikte çözülünce): <var>X</var><sub>a</sub>/<var>X</var> = <var>k</var><sub>l</sub>(<var>bs</var> + <var>k</var>)/Δ(<var>s</var>).</p>
       <p>Modelde lastik doğrusal bir yaydır, bu yüzden tekerleği aşağı çekebilir. Uzama <var>x</var><sub>t</sub> − <var>x</var> statik lastik ezilmesi (<var>m</var> + <var>m</var><sub>t</sub>)<var>g</var>/<var>k</var><sub>l</sub>'yi aşarsa gerçek bir tekerlek yoldan kalkardı; pafta bunu modellemez, işaretler. Yol <var>V</var> hızıyla gelir; çizim düşey hareketi yatay mesafeden 6 kat büyük gösterir.</p>`,
 
   // ---------- 3 Four types
   't.h2': 'Dört transfer fonksiyonu türü bu dersin bütün elemanlarını kapsar',
-  't.src': 'Bölüm 5.4, slayt 27 ile 46 arası',
+  't.src': 'Bölüm 5.4, slayt 25 ile 44 arası',
   'hw.types': `
     <ol>
       <li><b>Eleman</b> altından bir eleman seçin. Transfer fonksiyonu, türü ve birim basamak yanıtı paftada görünür.</li>
@@ -1427,7 +1427,7 @@ I18N.tr = {
 
   // ---------- 4 wn and zeta
   'p.h2': 'ω<sub>n</sub> ve ζ doğrudan paydadan okunur',
-  'p.src': 'Problem 1 ile 4 arası, slayt 48 ile 55 arası',
+  'p.src': 'Problem 1 ile 4 arası, slayt 46 ile 53 arası',
   'hw.params': `
     <ol>
       <li>Bir problem seçin. Problem 1 ile 3 notlardaki verileri kullanır; Problem 4 kendi kaydırıcılarının değerlerini kullanır, böylece her öğrenci farklı sayılarla çalışabilir.</li>
@@ -1448,13 +1448,13 @@ I18N.tr = {
   'p.pq': 'Problem 1\'de ζ = 0,011. Hareket büyük ölçüde sönene kadar kütle aşağı yukarı kaç kez salınır?',
   'p.pa': 'Zarf e<sup>−ζω<sub>n</sub>t</sup> ile azalır, yani 4/(ζω<sub>n</sub>) ≈ 2860 s sonra %2 civarına iner. Bir periyot 2π/ω<sub>d</sub> ≈ 50 s, yani kütle yaklaşık 57 kez salınır. Basamak grafiği bunun ilk 300 s\'sini gösterir.',
   'p.model': `
-      <p>Paydayı baş katsayısı 1 olacak biçimde yazın ve standart biçimle terim terim karşılaştırın (slayt 39 ve 45):</p>
+      <p>Paydayı baş katsayısı 1 olacak biçimde yazın ve standart biçimle terim terim karşılaştırın (slayt 37 ve 43):</p>
       <div class="eq"><span class="frac"><span>çıkış</span><span>giriş</span></span> = <span class="frac"><span><var>K</var><sub>s</sub><var>ω</var><sub>n</sub><sup>2</sup></span><span><var>s</var><sup>2</sup> + 2<var>ζω</var><sub>n</sub><var>s</var> + <var>ω</var><sub>n</sub><sup>2</sup></span></span></div>
       <p><var>ζ</var> &lt; 1 için kutuplar <var>s</var> = −<var>ζω</var><sub>n</sub> ± <var>jω</var><sub>n</sub>√(1 − <var>ζ</var><sup>2</sup>)'dir. Başlangıç noktasına uzaklıkları <var>ω</var><sub>n</sub>'dir; <var>ζ</var> ne kadar küçükse sanal eksene o kadar yakındırlar. Notlar Problem 1, 2 ve 4'te sönüm oranını ξ (ksi) ile yazmıştı; bu pafta, sunumdaki gibi ζ kullanır. Ders 6 basamak yanıtını bu iki sayıyla okur.</p>`,
 
   // ---------- 5 Two disks
   'd.h2': 'Esnek mil üzerindeki iki disk hızlanmayı ve burulmayı sürdürür',
-  'd.src': 'Problem 5, slayt 56 ile 58 arası',
+  'd.src': 'Problem 5, slayt 54 ile 56 arası',
   'hw.disks': `
     <ol>
       <li>Motorun pinyonu nasıl süreceğini seçin: sabit bir tork ya da 0,5 s süren bir darbe. Tork <var>T</var>'yi, dişli oranı <var>R</var><sub>2</sub>/<var>R</var>'yi, iki eylemsizlik momentini ve mil rijitliği <var>K</var>'yi ayarlayın.</li>
@@ -1473,7 +1473,7 @@ I18N.tr = {
   'd.pq': 'Yarım saniyelik tork darbesine geçin. Motor bıraktıktan sonra diskler ne yapar?',
   'd.pa': 'Sabit bir ortalama hızla dönmeyi sürdürürler, çünkü onları yere bağlayan bir şey yoktur; ve model sönümsüz olduğu için birbirlerine karşı ω = √(<var>K</var>(<var>J</var><sub>1</sub> + <var>J</var><sub>2</sub>)/(<var>J</var><sub>1</sub><var>J</var><sub>2</sub>)) frekansında sonsuza dek burulurlar. Transfer fonksiyonu da aynısını söyler: <var>s</var> = 0\'da iki kutup ve sanal eksen üzerinde bir çift.',
   'd.model': `
-      <p>Dişli (1), alt disk (2), üst disk (3), slayt 57:</p>
+      <p>Dişli (1), alt disk (2), üst disk (3), slayt 55:</p>
       <div class="eq"><var>T</var><sub>2</sub> = <span class="frac"><span><var>R</var><sub>2</sub></span><span><var>R</var></span></span><var>T</var>,&nbsp;&nbsp; <var>J</var><sub>2</sub><var>θ̈</var><sub>2</sub> = <var>T</var><sub>2</sub> − <var>K</var>(<var>θ</var><sub>2</sub> − <var>θ</var><sub>1</sub>),&nbsp;&nbsp; <var>J</var><sub>1</sub><var>θ̈</var><sub>1</sub> = <var>K</var>(<var>θ</var><sub>2</sub> − <var>θ</var><sub>1</sub>)</div>
       <div class="eq"><span class="frac"><span><var>θ</var><sub>1</sub>(<var>s</var>)</span><span><var>T</var>(<var>s</var>)</span></span> = <span class="frac"><span><var>R</var><sub>2</sub>/<var>R</var></span><span><var>s</var><sup>2</sup>(<var>J</var><sub>1</sub><var>J</var><sub>2</sub><var>s</var><sup>2</sup>/<var>K</var> + <var>J</var><sub>1</sub> + <var>J</var><sub>2</sub>)</span></span></div>
       <p><var>s</var><sup>2</sup> çarpanı başlangıç noktasında iki kutup verir: sabit bir tork diskleri giderek daha hızlı döndürür. Öteki çarpan disklerin birbirine karşı salınımını verir. Problemdeki gibi pinyonun eylemsizliği ve yatak sürtünmesi ihmal edilmiştir.</p>`,
@@ -1580,7 +1580,7 @@ const motorSheet = (() => {
     if (L) s3.push({ x: L.t, y: L.i, c: TK['--alt'], track: true });
     plot($('#m-p3'), { x: [0, T_], series: s3, cursor: t });
   }
-  // Your turn, slide 64
+  // Your turn, slide 62
   const yt = { g: 20, t: 4, w: 240, s: 16 };
   let ytState = null;
   $('#yt-load').addEventListener('click', () => {
@@ -1761,28 +1761,28 @@ const typesSheet = (() => {
   };
   const EL = {
     res: { name: { en: 'Resistor', tr: 'Direnç' }, type: 'P', tf: F('I(s)', 'E(s)') + ' = ' + F('1', V('R')),
-      io: { en: 'Input: a 1 V voltage step. Output: the current i in A. Slides 28 and 29.', tr: 'Giriş: 1 V gerilim basamağı. Çıkış: A cinsinden akım i. Slayt 28 ve 29.' },
+      io: { en: 'Input: a 1 V voltage step. Output: the current i in A. Slides 26 and 27.', tr: 'Giriş: 1 V gerilim basamağı. Çıkış: A cinsinden akım i. Slayt 26 ve 27.' },
       sl: [{ id: 'R', label: { en: 'Resistance <var>R</var>', tr: 'Direnç <var>R</var>' }, min: 1, max: 100, step: 1, value: 10, unit: 'Ω', digits: 0 }],
       spec: p => ({ kind: 'P', K: 1 / p.R }), ro: p => [[T('Gain', 'Kazanç') + ' 1/<var>R</var>', fmt(1 / p.R) + ' A/V']] },
     cap: { name: { en: 'Capacitor', tr: 'Kondansatör' }, type: 'I', tf: F('E(s)', 'I(s)') + ' = ' + F('1', V('C') + V('s')),
-      io: { en: 'Input: a 1 mA current step. Output: the voltage e in V. Slides 29 and 30.', tr: 'Giriş: 1 mA akım basamağı. Çıkış: V cinsinden gerilim e. Slayt 29 ve 30.' },
+      io: { en: 'Input: a 1 mA current step. Output: the voltage e in V. Slides 27 and 28.', tr: 'Giriş: 1 mA akım basamağı. Çıkış: V cinsinden gerilim e. Slayt 27 ve 28.' },
       sl: [{ id: 'C', label: { en: 'Capacitance <var>C</var>', tr: 'Kapasite <var>C</var>' }, min: 10, max: 1000, step: 10, value: 100, unit: 'µF', digits: 0 }],
       spec: p => ({ kind: 'I', K: 1e-3 / (p.C * 1e-6), T: 1 }), ro: p => [[T('Rate of change', 'Değişim hızı') + ' <var>I</var>/<var>C</var>', fmt(1e-3 / (p.C * 1e-6)) + ' V/s']] },
     rc: { name: { en: 'RC circuit', tr: 'RC devresi' }, type: 'F', tf: F('E<sub>C</sub>(s)', 'E(s)') + ' = ' + F('1', V('RC') + V('s') + ' + 1'),
-      io: { en: 'Input: a 1 V voltage step. Output: the capacitor voltage in V. Slides 31 to 34.', tr: 'Giriş: 1 V gerilim basamağı. Çıkış: V cinsinden kondansatör gerilimi. Slayt 31 ile 34 arası.' },
+      io: { en: 'Input: a 1 V voltage step. Output: the capacitor voltage in V. Slides 29 to 32.', tr: 'Giriş: 1 V gerilim basamağı. Çıkış: V cinsinden kondansatör gerilimi. Slayt 29 ile 32 arası.' },
       sl: [{ id: 'R', label: { en: 'Resistance <var>R</var>', tr: 'Direnç <var>R</var>' }, min: 1, max: 100, step: 1, value: 10, unit: 'kΩ', digits: 0 }, { id: 'C', label: { en: 'Capacitance <var>C</var>', tr: 'Kapasite <var>C</var>' }, min: 10, max: 1000, step: 10, value: 100, unit: 'µF', digits: 0 }],
       spec: p => ({ kind: 'F', K: 1, tau: p.R * 1e3 * p.C * 1e-6 }), ro: p => [[T('Time constant', 'Zaman sabiti') + ' <var>RC</var>', fmt(p.R * 1e3 * p.C * 1e-6) + ' s'], [T('Gain', 'Kazanç'), '1']] },
     rot: { name: { en: 'Rotating J and b', tr: 'Dönen J ve b' }, type: 'F', tf: F('ω(s)', 'T(s)') + ' = ' + F('1/' + V('b'), '(' + V('J') + '/' + V('b') + ')' + V('s') + ' + 1'),
-      io: { en: 'Input: a 1 N·m torque step. Output: the speed ω in rad/s. Slides 41 and 42.', tr: 'Giriş: 1 N·m tork basamağı. Çıkış: rad/s cinsinden hız ω. Slayt 41 ve 42.' },
+      io: { en: 'Input: a 1 N·m torque step. Output: the speed ω in rad/s. Slides 39 and 40.', tr: 'Giriş: 1 N·m tork basamağı. Çıkış: rad/s cinsinden hız ω. Slayt 39 ve 40.' },
       sl: [{ id: 'J', label: { en: 'Inertia <var>J</var>', tr: 'Eylemsizlik momenti <var>J</var>' }, min: 0.01, max: 1, step: 0.01, value: 0.2, unit: 'kg·m²', digits: 2 }, { id: 'b', label: { en: 'Damping <var>b</var>', tr: 'Sönüm katsayısı <var>b</var>' }, min: 0.01, max: 1, step: 0.01, value: 0.1, unit: 'N·m·s', digits: 2 }],
       spec: p => ({ kind: 'F', K: 1 / p.b, tau: p.J / p.b }), ro: p => [[T('Time constant', 'Zaman sabiti') + ' <var>J</var>/<var>b</var>', fmt(p.J / p.b) + ' s'], [T('Gain', 'Kazanç') + ' 1/<var>b</var>', fmt(1 / p.b) + ' rad/(N·m·s)']] },
     rlc: { name: { en: 'RLC circuit', tr: 'RLC devresi' }, type: 'S', tf: F('E<sub>C</sub>(s)', 'E(s)') + ' = ' + F('1', V('LC') + V('s') + '<sup>2</sup> + ' + V('RC') + V('s') + ' + 1'),
-      io: { en: 'Input: a 1 V voltage step. Output: the capacitor voltage in V. Slides 35 to 40.', tr: 'Giriş: 1 V gerilim basamağı. Çıkış: V cinsinden kondansatör gerilimi. Slayt 35 ile 40 arası.' },
+      io: { en: 'Input: a 1 V voltage step. Output: the capacitor voltage in V. Slides 33 to 38.', tr: 'Giriş: 1 V gerilim basamağı. Çıkış: V cinsinden kondansatör gerilimi. Slayt 33 ile 38 arası.' },
       sl: [{ id: 'R', label: { en: 'Resistance <var>R</var>', tr: 'Direnç <var>R</var>' }, min: 0.5, max: 40, step: 0.5, value: 5, unit: 'Ω', digits: 1 }, { id: 'L', label: { en: 'Inductance <var>L</var>', tr: 'Endüktans <var>L</var>' }, min: 1, max: 100, step: 1, value: 3, unit: 'mH', digits: 0 }, { id: 'C', label: { en: 'Capacitance <var>C</var>', tr: 'Kapasite <var>C</var>' }, min: 10, max: 500, step: 10, value: 150, unit: 'µF', digits: 0 }],
       spec: p => ({ kind: 'S', K: 1, a2: p.L * 1e-3 * p.C * 1e-6, a1: p.R * p.C * 1e-6, a0: 1 }),
       ro: p => { const r = Model.rlc(p.L * 1e-3, p.R, p.C * 1e-6); return [['ω<sub>n</sub> = 1/√(<var>LC</var>)', fmt(r.wn) + ' rad/s'], ['ζ = (<var>R</var>/2)√(<var>C</var>/<var>L</var>)', fmt(r.z)], [T('Gain', 'Kazanç') + ' <var>K</var><sub>s</sub>', '1']]; } },
     msd: { name: { en: 'Mass, spring, damper', tr: 'Kütle, yay, sönümleyici' }, type: 'S', tf: F('X(s)', 'F(s)') + ' = ' + F('1', V('m') + V('s') + '<sup>2</sup> + ' + V('b') + V('s') + ' + ' + V('k')),
-      io: { en: 'Input: a 1 N force step. Output: the displacement x in m. Slides 43 to 45.', tr: 'Giriş: 1 N kuvvet basamağı. Çıkış: m cinsinden yer değiştirme x. Slayt 43 ile 45 arası.' },
+      io: { en: 'Input: a 1 N force step. Output: the displacement x in m. Slides 41 to 43.', tr: 'Giriş: 1 N kuvvet basamağı. Çıkış: m cinsinden yer değiştirme x. Slayt 41 ile 43 arası.' },
       sl: [{ id: 'm', label: { en: 'Mass <var>m</var>', tr: 'Kütle <var>m</var>' }, min: 0.5, max: 20, step: 0.5, value: 2, unit: 'kg', digits: 1 }, { id: 'b', label: { en: 'Damper <var>b</var>', tr: 'Sönümleyici <var>b</var>' }, min: 0, max: 40, step: 0.5, value: 4, unit: 'N·s/m', digits: 1 }, { id: 'k', label: { en: 'Spring <var>k</var>', tr: 'Yay <var>k</var>' }, min: 10, max: 500, step: 5, value: 100, unit: 'N/m', digits: 0 }],
       spec: p => ({ kind: 'S', K: 1 / p.k, a2: p.m, a1: p.b, a0: p.k, Tmax: 30 }),
       ro: p => { const r = Model.second(p.m, p.b, p.k); return [['ω<sub>n</sub> = √(<var>k</var>/<var>m</var>)', fmt(r.wn) + ' rad/s'], ['ζ = <var>b</var>/(2√(<var>km</var>))', fmt(r.z)], [T('Gain', 'Kazanç') + ' <var>K</var><sub>s</sub> = 1/<var>k</var>', fmt(r.Ks) + ' m/N']]; } }
@@ -1827,7 +1827,7 @@ const typesSheet = (() => {
     { tf: F('ω(s)', 'E(s)') + ' = ' + F('1/' + V('k') + '<sub>2</sub>', V('τs') + ' + 1'), what: { en: 'DC motor with L neglected (Example 1)', tr: 'L ihmal edilmiş DC motor (Örnek 1)' }, a: 2, why: { en: 'First order with time constant τ = JR/(k₁k₂).', tr: 'τ = JR/(k₁k₂) zaman sabitli birinci mertebe.' } },
     { tf: F('V(s)', 'U(s)') + ' = ' + F('1/' + V('m'), V('s') + ' + ' + V('b') + '/' + V('m')), what: { en: 'Cruise control (Franklin Example 2.1)', tr: 'Hız sabitleyici (Franklin Örnek 2.1)' }, a: 2, why: { en: 'First order: τ = m/b = 20 s for the car of the slides.', tr: 'Birinci mertebe: slaytlardaki araç için τ = m/b = 20 s.' } },
     { tf: F('Y(s)', 'F(s)') + ' = ' + F('1', '12.5' + V('s') + '<sup>2</sup> + 0.035' + V('s') + ' + 0.2'), what: { en: 'Problem 1', tr: 'Problem 1' }, a: 3, why: { en: 'Second order with ζ = 0.011: it rings for a long time.', tr: 'ζ = 0,011 olan ikinci mertebe: uzun süre salınır.' } },
-    { tf: F('X<sub>a</sub>(s)', 'X(s)') + ' = ' + F(V('bs') + ' + ' + V('k'), V('ms') + '<sup>2</sup> + ' + V('bs') + ' + ' + V('k')), what: { en: 'One-mass suspension, road in (slide 18)', tr: 'Tek kütleli süspansiyon, giriş yol (slayt 18)' }, a: 3, why: { en: 'The denominator is second order, so it is a vibration-type element; the numerator only shapes the response.', tr: 'Payda ikinci mertebedir, bu yüzden titreşimli türdendir; pay yalnız yanıtın biçimini etkiler.' } },
+    { tf: F('X<sub>a</sub>(s)', 'X(s)') + ' = ' + F(V('bs') + ' + ' + V('k'), V('ms') + '<sup>2</sup> + ' + V('bs') + ' + ' + V('k')), what: { en: 'One-mass suspension, road in (slide 17)', tr: 'Tek kütleli süspansiyon, giriş yol (slayt 17)' }, a: 3, why: { en: 'The denominator is second order, so it is a vibration-type element; the numerator only shapes the response.', tr: 'Payda ikinci mertebedir, bu yüzden titreşimli türdendir; pay yalnız yanıtın biçimini etkiler.' } },
     { tf: F('θ<sub>1</sub>(s)', 'T(s)') + ' = ' + F(V('R') + '<sub>2</sub>/' + V('R'), V('s') + '<sup>2</sup>(' + V('J') + '<sub>1</sub>' + V('J') + '<sub>2</sub>' + V('s') + '<sup>2</sup>/' + V('K') + ' + ' + V('J') + '<sub>1</sub> + ' + V('J') + '<sub>2</sub>)'), what: { en: 'Problem 5, two disks', tr: 'Problem 5, iki disk' }, a: 4, why: { en: 'None of the four alone: two integrators in series with an undamped oscillation.', tr: 'Dördünden hiçbiri tek başına değil: iki integral alıcı ve sönümsüz bir salınım seri bağlı.' } }
   ];
   const OPT = [{ en: 'proportional', tr: 'oransal' }, { en: 'integrating', tr: 'integral alan' }, { en: 'time constant', tr: 'zaman sabitli' }, { en: 'vibration', tr: 'titreşimli' }, { en: 'none of the four', tr: 'dördünden hiçbiri' }];
@@ -1873,7 +1873,7 @@ const paramsSheet = (() => {
       const r = Model.second(12.5, 0.035, 0.2);
       return { r, unit: 'm/N', input: { en: 'force step of 1 N, output y in m', tr: '1 N kuvvet basamağı, çıkış m cinsinden y' }, given: [['<var>m</var>', n(12.5) + ' kg'], ['<var>k</var>', n(0.2) + ' N/m'], ['<var>b</var>', n(0.035) + ' N·s/m']],
         tf: F('<var>Y</var>(<var>s</var>)', '<var>F</var>(<var>s</var>)') + ' = ' + F(n(0.08), '<var>s</var><sup>2</sup> + ' + n(0.0028) + ' <var>s</var> + ' + n(0.016)),
-        note: { en: 'Mass on a spring and a damper, slides 48 and 49.', tr: 'Yay ve sönümleyiciye bağlı kütle, slayt 48 ve 49.' },
+        note: { en: 'Mass on a spring and a damper, slides 46 and 47.', tr: 'Yay ve sönümleyiciye bağlı kütle, slayt 46 ve 47.' },
         steps: { en: ['Divide by <var>m</var> = 12.5: <var>s</var><sup>2</sup> + (0.035/12.5)<var>s</var> + 0.2/12.5 = <var>s</var><sup>2</sup> + 0.0028<var>s</var> + 0.016.',
           'ω<sub>n</sub><sup>2</sup> = 0.016, so ω<sub>n</sub> = 0.126 rad/s.', '2ζω<sub>n</sub> = 0.0028, so ζ = 0.0028/(2 · 0.126) = 0.011.', '<var>K</var><sub>s</sub>ω<sub>n</sub><sup>2</sup> = 1/<var>m</var> = 0.08, so <var>K</var><sub>s</sub> = 0.08/0.016 = 5 m/N (= 1/<var>k</var>).'],
           tr: ['<var>m</var> = 12,5 ile bölün: <var>s</var><sup>2</sup> + (0,035/12,5)<var>s</var> + 0,2/12,5 = <var>s</var><sup>2</sup> + 0,0028<var>s</var> + 0,016.',
@@ -1883,7 +1883,7 @@ const paramsSheet = (() => {
       const r = Model.second(2000, 5000, 16500);
       return { r, unit: 'm/N', input: { en: 'force step of 1 N, output x in m', tr: '1 N kuvvet basamağı, çıkış m cinsinden x' }, given: [['<var>m</var>', '2000 kg'], ['<var>k</var>', n(16.5) + ' kN/m'], ['<var>b</var>', '5 kN·s/m']],
         tf: F('<var>X</var>(<var>s</var>)', '<var>F</var>(<var>s</var>)') + ' = ' + F(n(0.0005), '<var>s</var><sup>2</sup> + ' + n(2.5) + ' <var>s</var> + ' + n(8.25)),
-        note: { en: 'Cart held by a spring and a damper, slides 50 and 51 (m = 2000 kg).', tr: 'Yay ve sönümleyiciyle tutulan araba, slayt 50 ve 51 (m = 2000 kg).' },
+        note: { en: 'Cart held by a spring and a damper, slides 48 and 49 (m = 2000 kg).', tr: 'Yay ve sönümleyiciyle tutulan araba, slayt 48 ve 49 (m = 2000 kg).' },
         steps: { en: ['Divide by <var>m</var> = 2000: <var>s</var><sup>2</sup> + 2.5<var>s</var> + 8.25.', 'ω<sub>n</sub> = √8.25 = 2.87 rad/s.', '2ζω<sub>n</sub> = 2.5, so ζ = 2.5/(2 · 2.87) = 0.435.', '<var>K</var><sub>s</sub> = 1/<var>k</var> = 1/16 500 = 6.06e-5 m/N.'],
           tr: ['<var>m</var> = 2000 ile bölün: <var>s</var><sup>2</sup> + 2,5<var>s</var> + 8,25.', 'ω<sub>n</sub> = √8,25 = 2,87 rad/s.', '2ζω<sub>n</sub> = 2,5, yani ζ = 2,5/(2 · 2,87) = 0,435.', '<var>K</var><sub>s</sub> = 1/<var>k</var> = 1/16 500 = 6,06e-5 m/N.'] } };
     }
@@ -1891,7 +1891,7 @@ const paramsSheet = (() => {
       const r = Model.rlc(0.003, 5, 150e-6);
       return { r, unit: 'V/V', input: { en: 'voltage step of 1 V, output e_c in V', tr: '1 V gerilim basamağı, çıkış V cinsinden e_c' }, given: [['<var>L</var>', n(0.003) + ' H'], ['<var>R</var>', '5 Ω'], ['<var>C</var>', '150 µF']],
         tf: F('<var>E</var><sub>c</sub>(<var>s</var>)', '<var>E</var><sub>g</sub>(<var>s</var>)') + ' = ' + F('2 222 222', '<var>s</var><sup>2</sup> + ' + n(1666.7) + ' <var>s</var> + 2 222 222'),
-        note: { en: 'Series RLC circuit, slides 52 and 53.', tr: 'Seri RLC devresi, slayt 52 ve 53.' },
+        note: { en: 'Series RLC circuit, slides 50 and 51.', tr: 'Seri RLC devresi, slayt 50 ve 51.' },
         steps: { en: ['Divide by <var>LC</var>: <var>s</var><sup>2</sup> + (<var>R</var>/<var>L</var>)<var>s</var> + 1/(<var>LC</var>) = <var>s</var><sup>2</sup> + 1666.7<var>s</var> + 2 222 222.', 'ω<sub>n</sub> = √2 222 222 = 1490.7 rad/s.', '2ζω<sub>n</sub> = 1666.7, so ζ = 1666.7/(2 · 1490.7) = 0.559.', 'The numerator equals ω<sub>n</sub><sup>2</sup>, so <var>K</var><sub>s</sub> = 1.'],
           tr: ['<var>LC</var> ile bölün: <var>s</var><sup>2</sup> + (<var>R</var>/<var>L</var>)<var>s</var> + 1/(<var>LC</var>) = <var>s</var><sup>2</sup> + 1666,7<var>s</var> + 2 222 222.', 'ω<sub>n</sub> = √2 222 222 = 1490,7 rad/s.', '2ζω<sub>n</sub> = 1666,7, yani ζ = 1666,7/(2 · 1490,7) = 0,559.', 'Pay ω<sub>n</sub><sup>2</sup>\'ye eşit, yani <var>K</var><sub>s</sub> = 1.'] } };
     }
@@ -1899,7 +1899,7 @@ const paramsSheet = (() => {
     const r = Model.second(m, B, K);
     return { r, unit: 'm/N', input: { en: 'force step of 1 N, output x in m', tr: '1 N kuvvet basamağı, çıkış m cinsinden x' }, given: [['<var>m</var>', m + ' kg'], ['<var>K</var><sub>1</sub> + <var>K</var><sub>2</sub>', K + ' N/m'], ['<var>B</var><sub>1</sub> + <var>B</var><sub>2</sub>', B + ' N·s/m']],
       tf: F('<var>X</var>(<var>s</var>)', '<var>F</var>(<var>s</var>)') + ' = ' + F('1', m + '<var>s</var><sup>2</sup> + ' + B + '<var>s</var> + ' + K),
-      note: { en: 'Beam on two springs and two dampers, slides 54 and 55. Parallel springs add, parallel dampers add. Choose your own numbers.', tr: 'İki yay ve iki sönümleyici üzerindeki kiriş, slayt 54 ve 55. Paralel yaylar toplanır, paralel sönümleyiciler toplanır. Kendi sayılarınızı seçin.' },
+      note: { en: 'Beam on two springs and two dampers, slides 52 and 53. Parallel springs add, parallel dampers add. Choose your own numbers.', tr: 'İki yay ve iki sönümleyici üzerindeki kiriş, slayt 52 ve 53. Paralel yaylar toplanır, paralel sönümleyiciler toplanır. Kendi sayılarınızı seçin.' },
       steps: { en: ['Parallel elements add: <var>K</var> = ' + K + ' N/m, <var>B</var> = ' + B + ' N·s/m.', 'ω<sub>n</sub> = √(<var>K</var>/<var>m</var>) = √(' + K + '/' + m + ') = ' + fmt(r.wn) + ' rad/s.',
         'ζ = <var>B</var>/(2√(<var>Km</var>)) = ' + fmt(r.z) + '.', '<var>K</var><sub>s</sub> = 1/<var>K</var> = ' + fmt(r.Ks) + ' m/N.'],
         tr: ['Paralel elemanlar toplanır: <var>K</var> = ' + K + ' N/m, <var>B</var> = ' + B + ' N·s/m.', 'ω<sub>n</sub> = √(<var>K</var>/<var>m</var>) = √(' + K + '/' + m + ') = ' + fmt(r.wn) + ' rad/s.',
@@ -2071,7 +2071,7 @@ const SortLogic = (() => {
   const trim = c => { let i = 0; while (i < c.length - 1 && Math.abs(c[i]) < 1e-14) i++; return c.slice(i); };
   const deg = c => trim(c).length - 1;
   const c0 = c => c[c.length - 1];
-  // transfer-function type of num/den, by the forms of the lecture's table (slide 46):
+  // transfer-function type of num/den, by the forms of the lecture's table (slide 44):
   // P: K, I: K/s, F: K/(tau s + 1), V: second-order denominator with a non-zero constant term (numerator of
   // order 0 or 1 with a non-zero constant, as the suspension X_a/X), N: anything else
   function classify(num, den) {
@@ -2450,7 +2450,7 @@ const SortLogic = (() => {
   function renderStatic() {
     if (!root) return;
     q('h3').textContent = T('Type sort', 'Tür avı');
-    q('.topic').textContent = T('Section 5.4, slides 27 to 46', 'Bölüm 5.4, slayt 27 ile 46');
+    q('.topic').textContent = T('Section 5.4, slides 25 to 44', 'Bölüm 5.4, slayt 25 ile 44');
     q('.sort-rules').innerHTML = cls
       ? T('Each card shows a transfer function, a step response or a physical system. The class votes for one of the five bins (A to E); a click only marks the vote. <b>Reveal</b> shows the answer and the reason, <b>Next</b> brings the next card.',
         'Her kartta bir transfer fonksiyonu, bir basamak yanıtı ya da bir fiziksel sistem var. Sınıf beş kutudan birine (A ile E) oy verir; tıklama yalnız oyu işaretler. <b>Göster</b> yanıtı ve gerekçesini açar, <b>Sonraki</b> yeni kartı getirir.')
@@ -2550,7 +2550,7 @@ const SortLogic = (() => {
   Games.register({
     id: 'sort', n: 1,
     title: { en: 'Type sort', tr: 'Tür avı' },
-    topic: { en: 'Section 5.4, slides 27 to 46', tr: 'Bölüm 5.4, slayt 27 ile 46' },
+    topic: { en: 'Section 5.4, slides 25 to 44', tr: 'Bölüm 5.4, slayt 25 ile 44' },
     blurb: { en: 'Sort transfer functions, step responses and physical systems into the four transfer-function types, or none of them. 90 seconds or practice.',
       tr: 'Transfer fonksiyonlarını, basamak yanıtlarını ve fiziksel sistemleri dört transfer fonksiyonu türüne ya da hiçbirine ayırın. 90 saniye ya da alıştırma.' },
     mount,
@@ -2777,7 +2777,7 @@ Games.register((() => {
   function render() {
     const rd = st.rd, info = INFO[st.lv];
     ui.h3.textContent = T('Triple match', 'Üçlü eşleştirme');
-    ui.topic.textContent = T('Problems 1 to 4, slides 39, 45 and 48 to 55', 'Problem 1–4, slayt 39, 45 ve 48–55');
+    ui.topic.textContent = T('Problems 1 to 4, slides 37, 43 and 46 to 53', 'Problem 1–4, slayt 37, 43 ve 46–53');
     ui.rules.innerHTML = T('Each system of a round appears three times: as a step response, as its poles in the s-plane and as a card with its parameters. Pick one item from each column; a correct triple locks in one colour and a number, a wrong one counts as a mistake and the reason is shown. All curves of a round share one time axis and are scaled to the final value 1; all pole plots share one scale and show the upper half of the s-plane (the other pole of a complex pair is its mirror image), so ωn can be compared across them.',
       'Bir turdaki her sistem üç kez görünür: basamak yanıtı olarak, s-düzlemindeki kutupları olarak ve parametrelerini veren bir kart olarak. Her sütundan bir öğe seç; doğru üçlü bir renk ve bir numarayla kilitlenir, yanlış üçlü hata sayılır ve nedeni yazılır. Bir turdaki bütün eğriler aynı zaman eksenini kullanır ve son değeri 1 olacak biçimde ölçeklenmiştir; bütün kutup çizimlerinin ölçeği de aynıdır ve s-düzleminin üst yarısını gösterir (karmaşık çiftin öbür kutbu ayna görüntüsüdür), böylece ωn değerleri karşılaştırılabilir.') +
       (classOn ? ' ' + T('Class mode: a click only marks an item; Reveal shows the right triples one by one.', 'Sınıf modu: tıklama yalnızca işaretler; Göster doğru üçlüleri tek tek açar.') : '');
@@ -2913,7 +2913,7 @@ Games.register((() => {
   return {
     id: 'match', n: 2,
     title: { en: 'Triple match', tr: 'Üçlü eşleştirme' },
-    topic: { en: 'Problems 1 to 4, slides 39, 45 and 48 to 55', tr: 'Problem 1–4, slayt 39, 45 ve 48–55' },
+    topic: { en: 'Problems 1 to 4, slides 37, 43 and 46 to 53', tr: 'Problem 1–4, slayt 37, 43 ve 46–53' },
     blurb: { en: 'Match each step response to its poles and to its ωn and ζ, its denominator or its m, b, k or L, R, C. Nine levels, ending with Problems 1 to 3.',
       tr: 'Her basamak yanıtını kutuplarıyla ve ωn, ζ değerleriyle, paydasıyla ya da m, b, k veya L, R, C değerleriyle eşleştir. Dokuz seviye; son üçünde Problem 1–3 var.' },
     mount, show() { if (st) render(); }, hide() {}, lang() { if (st) render(); }, redraw() { drawAll(); },
@@ -3128,7 +3128,7 @@ const TuneLogic = (() => {
   function render() {
     const lv = LV[S.lv];
     E.h3.textContent = T('Tune the suspension', 'Süspansiyonu ayarla');
-    E.topic.textContent = T('Example 2, Figs. 5.4 and 5.5, slides 15 to 21', 'Örnek 2, Şekil 5.4 ve 5.5, slayt 15 ile 21 arası');
+    E.topic.textContent = T('Example 2, Figs. 5.4 and 5.5, slides 15 to 19', 'Örnek 2, Şekil 5.4 ve 5.5, slayt 15 ile 19 arası');
     E.stat.innerHTML = T(`<span>Level <b>${S.lv + 1}</b> of ${NL}</span><span>Tries left <b>${TL.TRIES - S.used}</b> of ${TL.TRIES}</span><span>Stars <b>${total()}</b> of ${3 * NL}</span>`,
       `<span>Seviye <b>${S.lv + 1}</b> / ${NL}</span><span>Kalan deneme <b>${TL.TRIES - S.used}</b> / ${TL.TRIES}</span><span>Yıldız <b>${total()}</b> / ${3 * NL}</span>`);
     const tr2 = [], tr1 = [];
@@ -3345,7 +3345,7 @@ const TuneLogic = (() => {
   Games.register({
     id: 'tune', n: 3,
     title: { en: 'Tune the suspension', tr: 'Süspansiyonu ayarla' },
-    topic: { en: 'Example 2, Figs. 5.4 and 5.5, slides 15 to 21', tr: 'Örnek 2, Şekil 5.4 ve 5.5, slayt 15 ile 21 arası' },
+    topic: { en: 'Example 2, Figs. 5.4 and 5.5, slides 15 to 19', tr: 'Örnek 2, Şekil 5.4 ve 5.5, slayt 15 ile 19 arası' },
     blurb: { en: 'Set the spring and the damper of a quarter car so that it meets comfort, grip and travel limits on bumps, kerbs and wavy roads.',
       tr: 'Çeyrek taşıtın yayını ve sönümleyicisini kasiste, kaldırım kenarında ve dalgalı yolda konfor, yol tutuşu ve strok sınırlarını sağlayacak biçimde ayarla.' },
     mount,
@@ -3583,7 +3583,7 @@ const StopLogic = (() => {
   function render() {
     const lv = LV[S.lv];
     E.h3.textContent = T('Stop the disks', 'Diskleri durdur');
-    E.topic.textContent = T('Problem 5, slides 56 to 58', 'Problem 5, slayt 56 ile 58 arası');
+    E.topic.textContent = T('Problem 5, slides 54 to 56', 'Problem 5, slayt 54 ile 56 arası');
     E.stat.innerHTML = T(`<span>Level <b>${S.lv + 1}</b> of ${NL}</span><span>Tries left <b>${SL.TRIES - S.used}</b> of ${SL.TRIES}</span><span>Stars <b>${total()}</b> of ${3 * NL}</span>`,
       `<span>Seviye <b>${S.lv + 1}</b> / ${NL}</span><span>Kalan deneme <b>${SL.TRIES - S.used}</b> / ${SL.TRIES}</span><span>Yıldız <b>${total()}</b> / ${3 * NL}</span>`);
     E.rules.innerHTML = T(`The motor drives the lower disk through the gear, <var>T</var><sub>2</sub> = (<var>R</var><sub>2</sub>/<var>R</var>)<var>T</var>; the shaft has no damping, so any twist left in it keeps the disks swinging. Schedule the torque pulses (start, length, torque) and press <b>Run</b>. You have ${SL.TRIES} tries per level, with stars as in game 3: 3 for the first try, 2 for try 2 or 3, 1 after that.`,
@@ -3753,7 +3753,7 @@ const StopLogic = (() => {
   Games.register({
     id: 'stop', n: 4,
     title: { en: 'Stop the disks', tr: 'Diskleri durdur' },
-    topic: { en: 'Problem 5, slides 56 to 58', tr: 'Problem 5, slayt 56 ile 58 arası' },
+    topic: { en: 'Problem 5, slides 54 to 56', tr: 'Problem 5, slayt 54 ile 56 arası' },
     blurb: { en: 'Schedule torque pulses on the two disks of Problem 5 so that they turn by a target angle and stop with no twist left in the shaft.',
       tr: 'Problem 5\'teki iki diske tork darbelerini öyle planla ki hedef açı kadar dönsünler ve milde burulma kalmadan dursunlar.' },
     mount,
@@ -3835,7 +3835,7 @@ const ErrorsLogic = (() => {
       why: () => ({ en: 'With N = kg·m/s² and V·A = N·m/s the units reduce to seconds. A time constant must be a time.',
         tr: 'N = kg·m/s² ve V·A = N·m/s yazılınca birimler saniyeye iner. Zaman sabiti bir süre olmalıdır.' }) },
 
-    { id: 'elements', title: { en: 'Resistor, capacitor, RC circuit', tr: 'Direnç, kondansatör, RC devresi' }, src: { en: 'Section 5.4.1, slides 28 to 34', tr: 'Bölüm 5.4.1, slayt 28 ile 34' },
+    { id: 'elements', title: { en: 'Resistor, capacitor, RC circuit', tr: 'Direnç, kondansatör, RC devresi' }, src: { en: 'Section 5.4.1, slides 26 to 32', tr: 'Bölüm 5.4.1, slayt 26 ile 32' },
       task: (F, L) => L('Transfer functions of the electrical elements and of the RC circuit (Fig. 5.10).', 'Elektrik elemanlarının ve RC devresinin (Şekil 5.10) transfer fonksiyonları.'),
       p: r => ({ R: uni(r, 10, 1000), C: uni(r, 1e-4, 1e-2) }),
       sig: (p, s) => { const E = 1, G = 1 / (p.R * p.C * s), Ec = G / (1 + G) * E; return { E, Ec, I: p.C * s * Ec, Ir: E / p.R, Ic: p.C * s * E }; },
@@ -3853,7 +3853,7 @@ const ErrorsLogic = (() => {
         tr: `${V('E')}(${s})/${V('I')}(${s}) oranında giriş paydadır, yani akım: kondansatör akımın integralini alır. Giriş gerilim olsaydı ${V('I')}/${V('E')} = ${V('C')}${s} olurdu.` }),
       y2023: { en: 'This error was in the 2023 notes (slide 24): "when voltage is input".', tr: 'Bu hata 2023 notlarında vardı (slayt 24): "when voltage is input".' } },
 
-    { id: 'rotating', title: { en: 'Rotating inertia with a damper', tr: 'Sönümleyicili dönen eylemsizlik' }, src: { en: 'Section 5.4.2, slides 41 and 42', tr: 'Bölüm 5.4.2, slayt 41 ve 42' },
+    { id: 'rotating', title: { en: 'Rotating inertia with a damper', tr: 'Sönümleyicili dönen eylemsizlik' }, src: { en: 'Section 5.4.2, slides 39 and 40', tr: 'Bölüm 5.4.2, slayt 39 ve 40' },
       task: (F, L) => L(`Torque ${V('T')} drives the inertia ${V('J')} against the rotational damper ${V('b')} (Fig. 5.12). Find ${Sg(w)}/${Sg(V('T'))}.`, `${V('T')} torku ${V('J')} eylemsizliğini dönel sönümleyici ${V('b')}'ye karşı döndürür (Şekil 5.12). ${Sg(w)}/${Sg(V('T'))} bulunur.`),
       p: r => ({ J: uni(r, 0.01, 2), b: uni(r, 0.05, 3) }),
       sig: (p, s) => { const T = 1; return { T, w: T / (p.J * s + p.b) }; },
@@ -3871,7 +3871,7 @@ const ErrorsLogic = (() => {
       why: () => ({ en: `Divide top and bottom of (1/${V('J')})/(${s} + ${V('b')}/${V('J')}) by ${V('b')}/${V('J')}: the coefficient of ${s} becomes ${V('J')}/${V('b')}, which is the time constant of line 5.`,
         tr: `(1/${V('J')})/(${s} + ${V('b')}/${V('J')}) ifadesinin payı ve paydası ${V('b')}/${V('J')}'ye bölünür: ${s}'nin katsayısı ${V('J')}/${V('b')} olur, 5. satırdaki zaman sabiti budur.` }) },
 
-    { id: 'mbk', title: { en: 'Mass, spring and damper: standard form', tr: 'Kütle, yay ve sönümleyici: standart biçim' }, src: { en: 'Section 5.4.2, slides 43 to 45', tr: 'Bölüm 5.4.2, slayt 43 ile 45' },
+    { id: 'mbk', title: { en: 'Mass, spring and damper: standard form', tr: 'Kütle, yay ve sönümleyici: standart biçim' }, src: { en: 'Section 5.4.2, slides 41 to 43', tr: 'Bölüm 5.4.2, slayt 41 ile 43' },
       task: (F, L) => L(`Force ${V('F')} in, position ${V('x')} out (Fig. 5.13). Find the transfer function, ${wn}, ${z} and ${Sb('K', 's')}.`, `Giriş kuvvet ${V('F')}, çıkış konum ${V('x')} (Şekil 5.13). Transfer fonksiyonu, ${wn}, ${z} ve ${Sb('K', 's')} bulunur.`),
       p: r => ({ m: uni(r, 0.5, 20), b: uni(r, 0.1, 10), k: uni(r, 1, 200) }),
       sig: (p, s) => { const F = 1, X = F / (p.m * s * s + p.b * s + p.k); return { F, X, wn: Math.sqrt(p.k / p.m), z: p.b / (2 * Math.sqrt(p.k * p.m)) }; },
@@ -3888,7 +3888,7 @@ const ErrorsLogic = (() => {
       why: () => ({ en: `From ${V('m')}/${V('k')} = 1/${wn}² follows ${wn}² = ${V('k')}/${V('m')}. A stiffer spring raises the natural frequency, a heavier mass lowers it.`,
         tr: `${V('m')}/${V('k')} = 1/${wn}² eşitliğinden ${wn}² = ${V('k')}/${V('m')} çıkar. Daha sert yay doğal frekansı yükseltir, daha ağır kütle düşürür.` }) },
 
-    { id: 'susp1', title: { en: 'One-mass suspension', tr: 'Tek kütleli süspansiyon' }, src: { en: 'Example 2, slide 18', tr: 'Örnek 2, slayt 18' },
+    { id: 'susp1', title: { en: 'One-mass suspension', tr: 'Tek kütleli süspansiyon' }, src: { en: 'Example 2, slide 17', tr: 'Örnek 2, slayt 17' },
       task: (F, L) => L(`Body ${V('m')} on the spring ${V('k')} and damper ${V('b')} (Fig. 5.4); ${Sb('x', 'a')} and the road ${V('x')} up, the load ${V('F')} down.`, `Gövde ${V('m')}, yay ${V('k')} ve sönümleyici ${V('b')} üzerinde (Şekil 5.4); ${Sb('x', 'a')} ve yol ${V('x')} yukarı, yük ${V('F')} aşağı.`),
       p: r => ({ m: uni(r, 200, 600), b: uni(r, 500, 4000), k: uni(r, 1e4, 4e4) }),
       sig: (p, s) => { const X = 1, Fl = 0.37 * p.k, d = p.m * s * s + p.b * s + p.k; return { X, Fl, Xa: ((p.b * s + p.k) * X - Fl) / d, d }; },
@@ -3905,7 +3905,7 @@ const ErrorsLogic = (() => {
       why: () => ({ en: `The transform of ${V('b')}(${D1('x', 'a')} − ${D1('x')}) is ${V('b')}${s}(${Sb('X', 'a')} − ${V('X')}) with the same minus sign: the damper resists the relative velocity as the spring resists the relative displacement.`,
         tr: `${V('b')}(${D1('x', 'a')} − ${D1('x')}) teriminin dönüşümü aynı eksi işaretiyle ${V('b')}${s}(${Sb('X', 'a')} − ${V('X')}) olur: yay bağıl yer değiştirmeye nasıl karşı koyuyorsa sönümleyici de bağıl hıza öyle karşı koyar.` }) },
 
-    { id: 'susp2', title: { en: 'Two-mass suspension', tr: 'İki kütleli süspansiyon' }, src: { en: 'Example 2, slide 21', tr: 'Örnek 2, slayt 21' },
+    { id: 'susp2', title: { en: 'Two-mass suspension', tr: 'İki kütleli süspansiyon' }, src: { en: 'Example 2, slide 19', tr: 'Örnek 2, slayt 19' },
       task: (F, L) => L(`Body ${V('m')}, axle and wheel ${Sb('m', 't')}, tyre spring ${Sb('k', 'l')} (Fig. 5.5); all displacements up, the load ${V('F')} down on the body.`, `Gövde ${V('m')}, aks ve tekerlek ${Sb('m', 't')}, lastik yayı ${Sb('k', 'l')} (Şekil 5.5); bütün yer değiştirmeler yukarı, yük ${V('F')} gövdeye aşağı.`),
       p: r => ({ m: uni(r, 200, 600), mt: uni(r, 20, 60), b: uni(r, 500, 4000), k: uni(r, 1e4, 4e4), kl: uni(r, 1e5, 3e5) }),
       sig: (p, s) => {
@@ -3926,7 +3926,7 @@ const ErrorsLogic = (() => {
       why: () => ({ en: 'One spring-damper pair pushes the two masses with equal and opposite forces (Newton\'s third law). The body row has −k(...) − b(...), so the wheel row must have +k(...) + b(...), as the matrix row in line 4 shows.',
         tr: 'Tek bir yay-sönümleyici çifti iki kütleyi eşit ve zıt kuvvetlerle iter (Newton\'un üçüncü yasası). Gövde satırında −k(...) − b(...) varsa tekerlek satırında +k(...) + b(...) olmalıdır; 4. satırdaki matris satırı da bunu gösterir.' }) },
 
-    { id: 'rlc', title: { en: 'RLC circuit', tr: 'RLC devresi' }, src: { en: 'Section 5.4.1, slides 35 to 39', tr: 'Bölüm 5.4.1, slayt 35 ile 39' },
+    { id: 'rlc', title: { en: 'RLC circuit', tr: 'RLC devresi' }, src: { en: 'Section 5.4.1, slides 33 to 37', tr: 'Bölüm 5.4.1, slayt 33 ile 37' },
       task: (F, L) => L(`Series RLC circuit (Fig. 5.11), input ${V('e')}, output ${Sb('e', 'C')}.`, `Seri RLC devresi (Şekil 5.11), giriş ${V('e')}, çıkış ${Sb('e', 'C')}.`),
       p: r => ({ R: uni(r, 1, 100), L: uni(r, 1e-3, 0.5), C: uni(r, 1e-5, 1e-2) }),
       sig: (p, s) => { const E = 1, G = 1 / ((p.R + p.L * s) * p.C * s), Ec = G / (1 + G) * E, I = p.C * s * Ec; return { E, Ec, I, wn: 1 / Math.sqrt(p.L * p.C), z: (p.R / 2) * Math.sqrt(p.C / p.L) }; },
@@ -3943,7 +3943,7 @@ const ErrorsLogic = (() => {
       why: () => ({ en: `The inductor voltage ${Sb('E', 'L')} = ${V('L')}${s}${V('I')} is missing; line 1 lists it. Without it the circuit would be the RC circuit.`,
         tr: `Bobin gerilimi ${Sb('E', 'L')} = ${V('L')}${s}${V('I')} eksik; 1. satır onu sayıyor. Bu terim olmasa devre RC devresi olurdu.` }) },
 
-    { id: 'p1', title: { en: 'Problem 1 with numbers', tr: 'Sayılarla Problem 1' }, src: { en: 'Problem 1, slides 48 and 49', tr: 'Problem 1, slayt 48 ve 49' },
+    { id: 'p1', title: { en: 'Problem 1 with numbers', tr: 'Sayılarla Problem 1' }, src: { en: 'Problem 1, slides 46 and 47', tr: 'Problem 1, slayt 46 ve 47' },
       task: (F, L) => L(`${V('m')} = ${F.n(P1.m)} kg, ${V('k')} = ${F.n(P1.k)} N/m, ${V('b')} = ${F.n(P1.b)} N·s/m; input ${V('f')}, output ${V('y')}.`, `${V('m')} = ${F.n(P1.m)} kg, ${V('k')} = ${F.n(P1.k)} N/m, ${V('b')} = ${F.n(P1.b)} N·s/m; giriş ${V('f')}, çıkış ${V('y')}.`),
       p: () => P1, sig: (p, s) => ({ G: 1 / (p.m * s * s + p.b * s + p.k) }),
       lines: [
@@ -3958,7 +3958,7 @@ const ErrorsLogic = (() => {
       why: F => ({ en: `${V('k')}/${V('m')} = ${F.n(P1.k)}/${F.n(P1.m)} = ${F.n(NUM.p1.c)}, not ${F.n(10 * NUM.p1.c)}: the decimal point slipped. Line 3 already uses ${F.n(NUM.p1.c)}.`,
         tr: `${V('k')}/${V('m')} = ${F.n(P1.k)}/${F.n(P1.m)} = ${F.n(NUM.p1.c)}, ${F.n(10 * NUM.p1.c)} değil: ondalık virgül kaymış. 3. satır zaten ${F.n(NUM.p1.c)} kullanıyor.` }) },
 
-    { id: 'p2data', title: { en: 'Problem 2: the transfer function', tr: 'Problem 2: transfer fonksiyonu' }, src: { en: 'Problem 2, slides 50 and 51', tr: 'Problem 2, slayt 50 ve 51' },
+    { id: 'p2data', title: { en: 'Problem 2: the transfer function', tr: 'Problem 2: transfer fonksiyonu' }, src: { en: 'Problem 2, slides 48 and 49', tr: 'Problem 2, slayt 48 ve 49' },
       task: (F, L) => L(`A cart on wheels, tied to the wall by a spring and a damper; force ${V('f')} in, position ${V('x')} out.`, `Duvara yay ve sönümleyiciyle bağlı tekerlekli araba; giriş kuvvet ${V('f')}, çıkış konum ${V('x')}.`),
       p: () => P2, sig: (p, s) => ({ G: 1 / (p.m * s * s + p.b * s + p.k) }),
       lines: [
@@ -3975,7 +3975,7 @@ const ErrorsLogic = (() => {
         tr: `Sonraki her satır ${F.n(P2.m)}'e bölüyor: 1/${F.n(P2.m)} = ${F.n(NUM.p2.a)}, ${F.n(P2.b)}/${F.n(P2.m)} = ${F.n(NUM.p2.b)}. 200 kg ile araba için ${wn} = ${F.n(NUM.p2.w200, 3)} rad/s ve ${z} = ${F.n(NUM.p2.z200, 3)} olurdu.` }),
       y2023: { en: 'This error was in the 2023 notes: the figure gave 200 kg, the solution used 2000 kg. The deck keeps the solution and sets m = 2000 kg.', tr: 'Bu hata 2023 notlarında vardı: şekil 200 kg diyor, çözüm 2000 kg kullanıyordu. Sunum çözümü korur ve m = 2000 kg alır.' } },
 
-    { id: 'p2param', title: { en: 'Problem 2: the parameters', tr: 'Problem 2: parametreler' }, src: { en: 'Problem 2, slide 51', tr: 'Problem 2, slayt 51' },
+    { id: 'p2param', title: { en: 'Problem 2: the parameters', tr: 'Problem 2: parametreler' }, src: { en: 'Problem 2, slide 49', tr: 'Problem 2, slayt 49' },
       task: (F, L) => L(`${V('m')} = ${F.n(P2.m)} kg, ${V('k')} = ${F.n(P2.k)} N/m, ${V('b')} = ${F.n(P2.b)} N·s/m. Find ${wn}, ${z} and ${Sb('K', 's')}.`, `${V('m')} = ${F.n(P2.m)} kg, ${V('k')} = ${F.n(P2.k)} N/m, ${V('b')} = ${F.n(P2.b)} N·s/m. ${wn}, ${z} ve ${Sb('K', 's')} bulunur.`),
       p: () => P2, sig: (p, s) => ({ G: 1 / (p.m * s * s + p.b * s + p.k) }),
       lines: [
@@ -3991,7 +3991,7 @@ const ErrorsLogic = (() => {
         tr: `${Sb('K', 's')} = 1/${V('k')} ve ${V('k')}'nın birimi N/m, öyleyse ${Sb('K', 's')}'nin birimi m/N: bir newton kuvvet başına metre cinsinden yer değiştirme.` }),
       y2023: { en: 'This error was in the 2023 notes: the unit of K_s was written N/N.', tr: 'Bu hata 2023 notlarında vardı: K_s birimi N/N yazılmıştı.' } },
 
-    { id: 'p3', title: { en: 'Problem 3: RLC numbers', tr: 'Problem 3: RLC sayıları' }, src: { en: 'Problem 3, slides 52 and 53', tr: 'Problem 3, slayt 52 ve 53' },
+    { id: 'p3', title: { en: 'Problem 3: RLC numbers', tr: 'Problem 3: RLC sayıları' }, src: { en: 'Problem 3, slides 50 and 51', tr: 'Problem 3, slayt 50 ve 51' },
       task: (F, L) => L(`${V('L')} = ${F.n(P3.L)} H, ${V('R')} = ${F.n(P3.R)} Ω, ${V('C')} = ${F.n(P3.C * 1e6)}·10⁻⁶ F; input ${Sb('e', 'g')}, output ${Sb('e', 'c')}.`, `${V('L')} = ${F.n(P3.L)} H, ${V('R')} = ${F.n(P3.R)} Ω, ${V('C')} = ${F.n(P3.C * 1e6)}·10⁻⁶ F; giriş ${Sb('e', 'g')}, çıkış ${Sb('e', 'c')}.`),
       p: () => P3, sig: (p, s) => ({ G: (1 / (p.C * s)) / (p.L * s + p.R + 1 / (p.C * s)) }),
       lines: [
@@ -4008,7 +4008,7 @@ const ErrorsLogic = (() => {
         tr: `√${F.n(NUM.p3.short, 8)} = ${F.n(Math.sqrt(NUM.p3.short), 4)}. Kökün altındaki sayı 2. satırdaki 1/(${V('L')}${V('C')}) = ${F.n(NUM.p3.lc, 8)} olmalı; bir hane eksik.` }),
       y2023: { en: 'This error was in the handwritten 2023 solution; its result 1490.7 was right.', tr: 'Bu hata 2023\'teki el yazısı çözümde vardı; sonuç 1490,7 doğruydu.' } },
 
-    { id: 'p4', title: { en: 'Problem 4: beam on two springs', tr: 'Problem 4: iki yay üzerindeki kiriş' }, src: { en: 'Problem 4, slides 54 and 55', tr: 'Problem 4, slayt 54 ve 55' },
+    { id: 'p4', title: { en: 'Problem 4: beam on two springs', tr: 'Problem 4: iki yay üzerindeki kiriş' }, src: { en: 'Problem 4, slides 52 and 53', tr: 'Problem 4, slayt 52 ve 53' },
       task: (F, L) => L(`A beam ${V('m')} on two springs ${Sb('K', '1')}, ${Sb('K', '2')} and two dampers ${Sb('B', '1')}, ${Sb('B', '2')}; input ${V('f')}, output ${V('x')}.`, `İki yay ${Sb('K', '1')}, ${Sb('K', '2')} ve iki sönümleyici ${Sb('B', '1')}, ${Sb('B', '2')} üzerinde ${V('m')} kütleli kiriş; giriş ${V('f')}, çıkış ${V('x')}.`),
       p: r => ({ m: uni(r, 1, 50), B1: uni(r, 0.5, 20), B2: uni(r, 0.5, 20), K1: uni(r, 10, 500), K2: uni(r, 10, 500) }),
       sig: (p, s) => { const F = 1, X = F / (p.m * s * s + (p.B1 + p.B2) * s + p.K1 + p.K2); return { F, X, wn: Math.sqrt((p.K1 + p.K2) / p.m), z: (p.B1 + p.B2) / (2 * Math.sqrt((p.K1 + p.K2) * p.m)) }; },
@@ -4025,7 +4025,7 @@ const ErrorsLogic = (() => {
       why: () => ({ en: `Both dampers act on the same velocity, so their forces add: (${Sb('B', '1')} + ${Sb('B', '2')})${s}. Line 3 dropped ${Sb('B', '2')}${s}.`,
         tr: `İki sönümleyici aynı hızla çalışır, kuvvetleri toplanır: (${Sb('B', '1')} + ${Sb('B', '2')})${s}. 3. satırda ${Sb('B', '2')}${s} düşmüş.` }) },
 
-    { id: 'p5', title: { en: 'Problem 5: two disks', tr: 'Problem 5: iki disk' }, src: { en: 'Problem 5, slides 56 to 58', tr: 'Problem 5, slayt 56 ile 58' },
+    { id: 'p5', title: { en: 'Problem 5: two disks', tr: 'Problem 5: iki disk' }, src: { en: 'Problem 5, slides 54 to 56', tr: 'Problem 5, slayt 54 ile 56' },
       task: (F, L) => L(`The motor drives the lower disk ${Sb('J', '2')} through a pinion ${V('R')} and gear ${Sb('R', '2')}; a shaft ${V('K')} joins it to the upper disk ${Sb('J', '1')}. Input ${V('T')}, output ${Sb('θ', '1')}.`, `Motor alttaki disk ${Sb('J', '2')}'yi pinyon ${V('R')} ve dişli ${Sb('R', '2')} üzerinden döndürür; ${V('K')} mili onu üstteki disk ${Sb('J', '1')}'e bağlar. Giriş ${V('T')}, çıkış ${Sb('θ', '1')}.`),
       p: r => ({ J1: uni(r, 0.1, 3), J2: uni(r, 0.1, 3), K: uni(r, 5, 100), R: uni(r, 0.02, 0.1), R2: uni(r, 0.1, 0.4) }),
       sig: (p, s) => { const T = 1, T2 = p.R2 / p.R * T, a = p.J1 * s * s + p.K, c = p.J2 * s * s + p.K, D = a * c - p.K * p.K; return { T, T2, th1: p.K * T2 / D, th2: a * T2 / D }; },
@@ -4043,7 +4043,7 @@ const ErrorsLogic = (() => {
         tr: `Üstteki diske etkiyen mil torku ${V('K')}(${Sb('θ', '2')} − ${Sb('θ', '1')})'dir: alttaki disk öndeyse üstteki diski ileri döndürür. 4. satır bu işareti zaten kullanıyor.` }),
       y2023: { en: 'The 2023 notes mixed the two signs: the statement wrote K(θ₁ − θ₂), the solution K(θ₂ − θ₁).', tr: '2023 notları iki işareti karıştırıyordu: soru metni K(θ₁ − θ₂), çözüm K(θ₂ − θ₁) yazıyordu.' } },
 
-    { id: 'cruise', title: { en: 'Cruise control', tr: 'Hız sabitleyici' }, src: { en: 'Franklin et al. Example 2.1, slides 59 to 62', tr: 'Franklin vd. Örnek 2.1, slayt 59 ile 62' },
+    { id: 'cruise', title: { en: 'Cruise control', tr: 'Hız sabitleyici' }, src: { en: 'Franklin et al. Example 2.1, slides 57 to 59', tr: 'Franklin vd. Örnek 2.1, slayt 57 ile 59' },
       task: (F, L) => L(`A car of mass ${V('m')} with drag ${V('b')}${D1('x')}; engine force ${V('u')} in, speed ${V('v')} out.`, `Kütlesi ${V('m')}, sürtünmesi ${V('b')}${D1('x')} olan araç; giriş motor kuvveti ${V('u')}, çıkış hız ${V('v')}.`),
       p: r => ({ m: uni(r, 500, 2500), b: uni(r, 10, 200) }),
       sig: (p, s) => { const Uu = 1, X = Uu / (p.m * s * s + p.b * s); return { U: Uu, X, V: s * X }; },
@@ -4363,7 +4363,7 @@ Games.register((() => {
   const TITLES = [
     ['RC circuit: match the time constant', 'RC devresi: zaman sabitini tuttur'],
     ['Rotating J and b: gain and time constant', 'Dönen J ve b: kazanç ve zaman sabiti'],
-    ['The DC motor of slide 64', 'Slayt 64\'daki DC motor'],
+    ['The DC motor of slide 62', 'Slayt 62\'daki DC motor'],
     ['Mass-spring-damper: ωn, ζ and K<sub>s</sub>', 'Kütle-yay-sönümleyici: ωn, ζ ve K<sub>s</sub>'],
     ['RLC circuit: copy the curve', 'RLC devresi: eğriyi kopyala'],
     ['One curve, mechanical version', 'Tek eğri, mekanik sürüm'],
@@ -4383,8 +4383,8 @@ Games.register((() => {
         `Kaynak ${V('t')} = 0 anında ${V('E')} = ${nf(lv.E)} V'a çıkıyor. Kondansatör gerilimi kesikli eğriyi izlesin diye ${V('R')} ve ${V('C')} seç; hedefin zaman sabiti ${V('τ')} = ${nf(g.tau)} s.`];
       case 'jb': return [`A constant torque ${V('T')} = ${nf(lv.Tq)} N·m starts at ${V('t')} = 0. Read the final speed and the time constant off the dashed curve, then choose ${V('J')} and ${V('b')}.`,
         `${V('t')} = 0 anında sabit ${V('T')} = ${nf(lv.Tq)} N·m tork başlıyor. Kesikli eğriden son hızı ve zaman sabitini oku, sonra ${V('J')} ve ${V('b')} seç.`];
-      case 'motor': return [`The dashed curve is the speed of the motor in the Your turn task of slide 64 (${V('e')} = ${nf(lv.e)} V, ${V('L')} neglected, ${V('k', '1')} = ${V('k', '2')} = ${V('k')}). Rebuild the motor.`,
-        `Kesikli eğri, slayt 64'daki Your turn görevindeki motorun hızı (${V('e')} = ${nf(lv.e)} V, ${V('L')} ihmal, ${V('k', '1')} = ${V('k', '2')} = ${V('k')}). Motoru yeniden kur.`];
+      case 'motor': return [`The dashed curve is the speed of the motor in the Your turn task of slide 62 (${V('e')} = ${nf(lv.e)} V, ${V('L')} neglected, ${V('k', '1')} = ${V('k', '2')} = ${V('k')}). Rebuild the motor.`,
+        `Kesikli eğri, slayt 62'daki Your turn görevindeki motorun hızı (${V('e')} = ${nf(lv.e)} V, ${V('L')} ihmal, ${V('k', '1')} = ${V('k', '2')} = ${V('k')}). Motoru yeniden kur.`];
       case 'mbk': return [`A force step ${V('F')} = ${nf(lv.F)} N acts on the mass. Build a system with ${V('ω', 'n')} = ${nf(g.wn)} rad/s, ${V('ζ')} = ${nf(g.z)} and ${V('K', 's')} = ${nf(g.Ks)} m/N.`,
         `Kütleye ${V('F')} = ${nf(lv.F)} N basamak kuvvet etkiyor. ${V('ω', 'n')} = ${nf(g.wn)} rad/s, ${V('ζ')} = ${nf(g.z)} ve ${V('K', 's')} = ${nf(g.Ks)} m/N olan bir sistem kur.`];
       case 'rlc': return [`The source steps to ${V('E')} = ${nf(lv.E)} V. Read ${V('ω', 'n')} and ${V('ζ')} off the dashed capacitor voltage and build the circuit. Time is in milliseconds.`,
@@ -4570,8 +4570,8 @@ Games.register((() => {
     id: 'build', n: 6,
     title: { en: 'Build the model', tr: 'Modeli kur' },
     topic: { en: 'Sections 5.3 and 5.4, the analogy of Lecture 3', tr: 'Bölüm 5.3 ve 5.4, Ders 3\'teki benzetme' },
-    blurb: { en: 'Pick resistors, capacitors, inertias, masses, springs and dampers until your step response lies on the target curve. Nine levels, from an RC circuit to the DC motor of slide 64.',
-      tr: 'Basamak yanıtın hedef eğrinin üstüne oturana kadar direnç, kondansatör, eylemsizlik, kütle, yay ve sönümleyici seç. RC devresinden slayt 64\'daki DC motora dokuz seviye.' },
+    blurb: { en: 'Pick resistors, capacitors, inertias, masses, springs and dampers until your step response lies on the target curve. Nine levels, from an RC circuit to the DC motor of slide 62.',
+      tr: 'Basamak yanıtın hedef eğrinin üstüne oturana kadar direnç, kondansatör, eylemsizlik, kütle, yay ve sönümleyici seç. RC devresinden slayt 62\'daki DC motora dokuz seviye.' },
     mount, show() { if (st) render(); }, hide() {}, lang() { if (st) render(); }, redraw() { if (st) update(); },
     bestText(v) { return T(`Best: ${v} of ${MAXS} stars`, `En iyi: ${MAXS} yıldızdan ${v}`); }
   };
